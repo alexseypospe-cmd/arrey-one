@@ -1,20 +1,6 @@
 import java.util.Arrays;
-
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        // int [] weights = {80,81,82,83,84,85,86,87,0,0,0,0};
-        //  weights[0] = 80;
-        //int decemberWeight = weights[0];
-        // System.out.println(decemberWeight);
-        // System.out.println(weights[0]);
-        // System.out.println(weights[5]);
-        //int december = 0;
-        //System.out.println(weights[0]);
-        // for (int i = 0; i < weights.length; i++) {
-        //     System.out.println(weights[i]);
-        //}
         // Задание 1
         System.out.println("Задание 1");
         int[] whole = new int[3]; // целые числа
