@@ -46,8 +46,8 @@ public class Main {
             }
             System.out.print(namba[i]);
         }
-
         System.out.println();
+
         // Задание 3
         System.out.println("Задание 3");
         for (int i = whole.length - 1; i >= 0; i--) {
