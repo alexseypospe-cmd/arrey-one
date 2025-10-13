@@ -8,6 +8,7 @@ public class Main {
         int[] namba = {7, 5, 3};// целые объявленые
         // Задиние 2
         System.out.println("Задание 2");
+
         whole[0] = 1;
         whole[1] = 2;
         whole[2] = 3;
